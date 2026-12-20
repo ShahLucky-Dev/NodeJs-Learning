@@ -25,4 +25,4 @@ fs.unlinkSync("./copy.txt"); // it deletes the file
 
 fs.appendFileSync("./student.txt", "heyy i am new  \n"); //its append after line
 
-fs.unlinkSync("./myFolder");
+
