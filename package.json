@@ -2,6 +2,17 @@
   "name": "nodejs",
   "version": "1.0.0",
   "description": "",
+  "keywords": [],
+  "homepage": "https://github.com/ShahLucky-Dev/NodeJs-Learning#readme",
+  "bugs": {
+    "url": "https://github.com/ShahLucky-Dev/NodeJs-Learning/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ShahLucky-Dev/NodeJs-Learning.git"
+  },
+  "license": "ISC",
+  "author": "",
   "type": "module",
   "main": "main.js",
   "scripts": {
@@ -9,17 +20,6 @@
     "start": "node main.js",
     "dev": "nodemon main.js"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/ShahLucky-Dev/NodeJs-Learning.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/ShahLucky-Dev/NodeJs-Learning/issues"
-  },
-  "homepage": "https://github.com/ShahLucky-Dev/NodeJs-Learning#readme",
   "dependencies": {
     "express": "^5.3.0"
   },
