@@ -19,6 +19,8 @@ const server = http.createServer((req, res) => {
     res.writeHead(404, { "Content-Type": "application/json" });
     res.end(JSON.stringify({ error: "route not found" }));
   }
+  // console.log(req.headers.host);
+  // console.log(req.headers["user-agent"]);
 });
 
 server.listen(3000);
